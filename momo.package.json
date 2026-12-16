@@ -39,7 +39,7 @@
   "registry": null,
   "standalone": false,
   "build": {
-    "test": null,
+    "test": "cargo test --workspace",
     "lint": null
   }
 }

@@ -1,0 +1,17 @@
+[package]
+name = "momo-bindings-types"
+description = "Types shared by the Momo runtime and Momo plugins."
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+categories.workspace = true
+keywords.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+momo-primitive = { workspace = true }
+fallback = { workspace = true }
+serde = { workspace = true, features = ["derive"] }
+log = { workspace = true, features = ["serde"] }
+vfs = { workspace = true }
