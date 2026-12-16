@@ -1,0 +1,45 @@
+{
+  "$schema": "../momo-engine/docs/contracts/momo.package.schema.json",
+  "id": "momo-foundation",
+  "name": "Momo Foundation",
+  "version": "0.1.0",
+  "kind": "crate",
+  "owner": "momo-systems",
+  "requires": {},
+  "optionalRequires": [],
+  "rust": {
+    "workspace": "rust/Cargo.toml",
+    "crates": [
+      {
+        "name": "momo-primitive",
+        "path": "rust/momo-primitive"
+      },
+      {
+        "name": "momo-bindings-types",
+        "path": "rust/momo-bindings-types"
+      },
+      {
+        "name": "momo-scene",
+        "path": "rust/momo-scene"
+      }
+    ]
+  },
+  "ui": null,
+  "assets": null,
+  "contributes": {
+    "modules": [],
+    "panes": [],
+    "extensions": []
+  },
+  "public": null,
+  "content": null,
+  "website": null,
+  "skills": null,
+  "docs": null,
+  "registry": null,
+  "standalone": false,
+  "build": {
+    "test": null,
+    "lint": null
+  }
+}
